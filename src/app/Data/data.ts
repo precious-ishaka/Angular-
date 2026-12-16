@@ -6,5 +6,5 @@ import { Component } from "@angular/core";
     templateUrl:"./data.html"
 })
 export class DataComponent{
-
+    name = "Data Component LOL"
 }

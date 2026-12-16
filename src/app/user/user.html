@@ -1,2 +1,15 @@
 <h1>UserComponent</h1>
+
+
+<button (click)="onSave">Save</button>
 <data></data>
+
+
+
+<div class="mt-4">
+<input type="text" class="bg-amber-300" [(ngModel)]="random">
+</div>
+@if(isChecked){
+    <div>True</div>
+}
+<p>{{random}}</p>
