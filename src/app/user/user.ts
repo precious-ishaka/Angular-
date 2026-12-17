@@ -1,18 +1,23 @@
 import { Component } from "@angular/core";
 import { DataComponent } from "../Data/data";
-import { FormsModule } from "@angular/forms";
+
+import { CommonModule } from "@angular/common";
 
 
 
 @Component({
     selector:"user",
-    imports:[DataComponent, FormsModule],
+    imports:[DataComponent,CommonModule],
     templateUrl:"./user.html"
 })
 export class userComponent{
-    
-    random = ""
-    onSave(){
-        
-    }
+   employees:any[] = [{
+    name: "Precious", number: 3, email: "kkfdjfjhcfj@gmail.com", dept: "DevOps"
+   },
+{
+    name: "Gift", number: 9, email: "kkfdjfjhcfj@gmail.com", dept: "Testing"
+   }]
+
+
+   list:any[] = ["price", "division", "place", "time"]
 }

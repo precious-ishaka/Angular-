@@ -1,15 +1,25 @@
-<h1>UserComponent</h1>
-
-
-<button (click)="onSave">Save</button>
+<div>
 <data></data>
-
-
-
-<div class="mt-4">
-<input type="text" class="bg-amber-300" [(ngModel)]="random">
+<div *ngFor="let emp of employees">
+  <div>
+    {{emp.name}}
+    {{emp.number}}
+    {{emp.email}}
+    {{emp.dept}}
+  </div>
 </div>
-@if(isChecked){
-    <div>True</div>
+
+
+<div *ngFor="let l of list">
+    {{l}}
+</div>
+
+<div class="flex gap-2">
+    @for(l of list; track l){
+    <div>
+        {{l}}
+    </div>
 }
-<p>{{random}}</p>
+</div>
+
+</div>
