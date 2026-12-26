@@ -1,13 +1,14 @@
 import { Component } from "@angular/core";
-import { DataComponent } from "../Data/data";
+
 
 import { CommonModule } from "@angular/common";
+import { RouterLink } from "@angular/router";
 
 
 
 @Component({
     selector:"user",
-    imports:[DataComponent,CommonModule],
+    imports:[CommonModule,RouterLink],
     templateUrl:"./user.html"
 })
 export class userComponent{
