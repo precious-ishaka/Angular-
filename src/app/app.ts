@@ -1,8 +1,10 @@
 import { Component, signal } from '@angular/core';
-import { userComponent } from './user/user';
+
+import { RouterOutlet } from '@angular/router';
+import { headCom } from './header/header';
 
 @Component({
-  imports: [ userComponent],
+  imports: [RouterOutlet, headCom],
   selector: 'app-root',
   templateUrl: './app.html',
 })
