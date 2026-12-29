@@ -2,4 +2,35 @@
     <h1>
         Login
     </h1>
+
+    <div class="bg-gray-300 m-3">
+   {{userForm.value.Lname | json}}
+    </div>
+
+<form #userForm="ngForm" (ngSubmit)="onSubmit(userForm)">
+    <div>
+    <label>FName</label>
+    <input type="text" placeholder="enter name" name="Fname" [(ngModel)]="userObj.fname" />
 </div>
+
+ <div>
+    <label>LName</label>
+    <input type="text" placeholder="enter ur last name" name="Lname" [(ngModel)]="userObj.lname" />
+</div>
+
+<div>
+    <label>Email</label>
+    <input type="email" placeholder="enter email" name="email" [(ngModel)]="userObj.email"/>
+</div>
+
+<div>
+    <label>Password</label>
+    <input type="password" placeholder="enter password " name="password" [(ngModel)]="userObj.password"/>
+</div>
+
+<button class="bg-amber-600 p-3">Submit</button>
+</form>
+
+</div>
+
+
